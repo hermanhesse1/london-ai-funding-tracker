@@ -1,0 +1,5 @@
+# Your own notes (outreach, contacts, applications) stay off GitHub
+private/
+
+__pycache__/
+.DS_Store

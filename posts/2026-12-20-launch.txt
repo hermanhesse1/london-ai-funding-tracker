@@ -1,0 +1,35 @@
+I've started a public tracker of London AI startups: who raised, how much, and which commercial roles they're hiring for.
+
+The first edition covers rounds announced 17 Nov to 18 Dec 2026.
+
+11 rounds, about $1.0bn announced. Half of that is one deal: Aries Global's $500M financing for software acquisitions. The other 10 rounds add up to about $500M, and the median round across all 11 was $15M.
+
+→ Aries Global: $500M growth financing led by General Catalyst. Buys B2B software companies and runs them on a shared AI platform.
+→ Model ML: $250M Series B led by General Atlantic and QED. AI agents for bankers, consultants and investors.
+→ Boltz: $110M Series A led by Bessemer. Foundation models for drug design.
+→ Agon: $70M Series A led by Northzone. AI infrastructure to train and test autonomous defence systems.
+→ Arondite: $30M Series A led by HV Capital. Software that coordinates autonomous systems for defence.
+→ Vertical: $15M seed led by Founders Fund. AI agents for engineering design and simulation.
+→ MINML: $9M seed led by Contrarian Ventures and Visionaries Tomorrow. AI for mineral exploration.
+→ Sablefell: $7M pre-seed led by Balderton. Sovereign AI models for cyber defence.
+→ ContextPath: $6.5M seed led by DIG Ventures. Self-improving AI agents for company workflows.
+→ Perry AI: $2.2M seed led by Haatch. A legal operating system for PE and VC funds.
+→ Sones: $1M pre-seed led by Future Present. A personal AI agent over iMessage and WhatsApp.
+
+Hiring for commercial roles in London, from their own careers pages on 20 Dec:
+→ Arondite: 9 roles, mostly business development into defence, national security and policing
+→ Model ML: 5, including Enterprise Account Executive, BDR and Head of Marketing
+→ Perry AI: Founding Commercial Hire
+→ Sablefell: Head of Sovereign Partnerships
+→ Boltz: Principal Solution Scientist
+
+Three things stood out:
+1. Defence and security made up 3 of the 11 rounds (Agon, Arondite, Sablefell).
+2. Only 2 of the 5 companies that raised under $10M list a commercial role. At that stage the first commercial hire seems to happen through the founders' network before anything gets posted.
+3. Arondite alone accounts for about half of the 17 open commercial roles.
+
+I'll update this every week. The data, sources and method are open on GitHub: https://github.com/hermanhesse1/london-ai-funding-tracker
+
+If I've missed a London AI round, tell me and I'll add it.
+
+#LondonTech #AI #Startups #VentureCapital
